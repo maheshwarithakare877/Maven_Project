@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Suite">
+
+    <test name="SmokeTests">
+
+        <classes>
+            <class name="day18.DemoTest"/>
+        </classes>
+
+    </test>
+
+</suite>
